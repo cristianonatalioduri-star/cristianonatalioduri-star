@@ -1,5 +1,5 @@
 
-Hi, gua Cristiano 👋
+Hi,saya Cristiano 👋
 
 masih pemula nih...
 
@@ -8,6 +8,6 @@ masih pemula nih...
 - C
 - C++
 
-📚 Lagi fokus belajar dulu,sampe bikin project kecil.
+📚 Lagi proses dulu,sampe bikin project kecil.
 
 Kalo lu juga lagi belajar, yuk belajar bareng!
